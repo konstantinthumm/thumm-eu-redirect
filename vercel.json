@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://konstantinthumm.de/$1",
+      "permanent": true
+    }
+  ]
+}
